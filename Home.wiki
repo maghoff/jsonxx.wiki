@@ -1,6 +1,6 @@
 == JSONxx ==
 
-This is a C++ library I wrote to help me generate JSON. It can also parse JSON, but it wasn't really designed with parsing in mind, so that is probably not what you want to use this library for yet. I hope to address that in a future version.
+This is a C++ library I wrote to help me generate JSON. It can also parse JSON, but it wasn't really designed with parsing in mind. I hope to address that in a future version.
 
 As shown in the [[http://bitbucket.org/maghoff/jsonxx/downloads/documentation.html|documentation]], JSON generation can look like this:
 
