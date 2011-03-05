@@ -32,7 +32,6 @@ int main() {
 This code outputs:
 
 {{{
-#!javascript
 {
     "arr": [
         0,
@@ -44,4 +43,4 @@ This code outputs:
 }
 }}}
 
-[[http://bitbucket.org/maghoff/jsonxx/downloads/documentation.html|Read more]].
+[[http://bitbucket.org/maghoff/jsonxx/downloads/documentation.html|Read the tutorial here.]]
