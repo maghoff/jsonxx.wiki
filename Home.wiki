@@ -2,6 +2,8 @@
 
 This is a C++ library I wrote to help me generate JSON. It can also parse JSON, but it wasn't really designed with parsing in mind. I hope to address that in a future version.
 
+What sets this library apart from others is that it is entirely streaming.
+
 As shown in the [[http://bitbucket.org/maghoff/jsonxx/downloads/documentation.html|documentation]], JSON generation can look like this:
 
 {{{
